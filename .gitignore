@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+_to_delete/
+# node surveys contain IP addresses; never commit them
+survey*.txt

@@ -1,0 +1,16 @@
+# irlp-ircbot 1.0.0
+[Unit]
+Description=IRLP node IRC status bot (read-only observer)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=irlpbot
+Group=irlpbot
+ExecStart=/usr/bin/python3 /opt/irlp-ircbot/irlp_ircbot.py --config /opt/irlp-ircbot/config.ini
+Environment=PYTHONDONTWRITEBYTECODE=1
+Restart=always
+RestartSec=15
+
+[Install]
+WantedBy=multi-user.target
