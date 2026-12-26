@@ -132,4 +132,4 @@ Template tokens: `{B}` bold, `{G}` green, `{R}` red, `{Y}` orange, `{C}` cyan, `
 
 ## License
 
-Not yet chosen.
+MIT. See [LICENSE](LICENSE).
